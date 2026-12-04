@@ -49,8 +49,10 @@ actions and paced computer activity above the mode presentations. Shared compone
 in `src/ui` derive the HUD, full-hand controls, review tools, and history from that
 session. Announcements use the same canonical events as visible history.
 
-The validation workflow runs lint, tests, and build on the feature branch and pull
-requests targeting main. The existing GitHub Pages deployment workflow is separate.
+Pull requests targeting main run lint, tests, and build. Each push to this new
+repository's main branch runs those same checks and then deploys its own Pages site.
+Open this inclusive-spades-game folder for independent development and verify its
+origin with git remote -v before pushing.
 
 ## Independent publication
 
