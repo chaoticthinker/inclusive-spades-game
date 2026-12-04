@@ -1,0 +1,27 @@
+/* Shared brand foundation. Values preserve the current demo's appearance.
+   The arcade polish pass will map mode-specific density onto these same tokens. */
+:root {
+  --color-arcade-base: #050a1a;
+  --color-arcade-panel: #0d1b43;
+  --color-brand-blue: #052985;
+  --color-brand-accent: #ffc208;
+  --color-ink: #03050a;
+  --color-paper: #ffffff;
+  --color-panel-light: #f0f5ff;
+  --font-readable: Inter, Arial, sans-serif;
+  --space-control-block: 12px;
+  --space-control-inline: 20px;
+  --radius-control: 10px;
+  --control-min-height: 64px;
+  --focus-width: 5px;
+  --focus-offset: 4px;
+  --motion-fast: 120ms;
+  --motion-standard: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-standard: 0ms;
+  }
+}

@@ -1,0 +1,343 @@
+
+/* Blind / Nonvisual mode */
+
+.blind-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: calc(100vh - 76px);
+  background: #ffffff;
+}
+
+.blind-sidebar {
+  padding: 36px 32px;
+  border-right: 2px solid #d6dce5;
+  background: #f6f8fc;
+}
+
+.blind-sidebar h2 {
+  margin: 0 0 40px;
+  font-size: 20px;
+  color: #052985;
+}
+
+.blind-stat {
+  margin-bottom: 36px;
+}
+
+.blind-stat h3,
+.keyboard-help h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #03050a;
+}
+
+.blind-stat p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.keyboard-help {
+  margin-top: 70px;
+}
+
+.keyboard-help p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 4px 0;
+}
+
+.blind-content {
+  width: 100%;
+  max-width: 1000px;
+  padding: 48px 60px 100px;
+}
+
+.blind-content h1 {
+  font-size: 38px;
+  margin-bottom: 36px;
+}
+
+.blind-welcome {
+  font-size: 24px;
+  margin: 0 0 20px;
+}
+
+.blind-players {
+  width: 100%;
+  max-width: 720px;
+  border: 2px solid #03050a;
+  border-radius: 12px;
+  background: #f0f5ff;
+  padding: 24px 28px;
+}
+
+.blind-players ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.blind-players li {
+  padding: 12px 0;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.blind-bags {
+  font-size: 20px;
+  margin: 36px 0 0;
+}
+
+.blind-content .primary-button {
+  margin-top: 60px;
+}
+
+.blind-announcement {
+  max-width: 760px;
+  padding: 28px;
+  background: #f0f5ff;
+  border: 2px solid #03050a;
+  border-radius: 12px;
+}
+
+.blind-announcement h2 {
+  margin: 0 0 20px;
+  color: #052985;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.blind-announcement p {
+  font-size: 22px;
+  line-height: 1.6;
+}
+
+.blind-placeholder {
+  margin: 32px 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .blind-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .blind-sidebar {
+    border-right: none;
+    border-bottom: 2px solid #d6dce5;
+  }
+
+  .blind-content {
+    padding: 32px 24px 80px;
+  }
+
+  .blind-content h1 {
+    font-size: 32px;
+  }
+}
+
+/* =====================================
+   BLIND MODE — ANNOUNCEMENTS & REVIEW
+   ===================================== */
+
+.blind-current-trick {
+  margin: 32px 0;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.blind-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.blind-controls .secondary-button {
+  font-size: 18px;
+  min-height: 52px;
+}
+
+.blind-review-panel {
+  margin-top: 32px;
+  max-width: 760px;
+  padding: 28px;
+  border: 2px solid #052985;
+  border-radius: 12px;
+  background: #f0f5ff;
+}
+
+.blind-review-panel h2 {
+  font-size: 26px;
+  margin: 0 0 20px;
+}
+
+.blind-review-panel dl {
+  display: grid;
+  grid-template-columns: minmax(130px, 1fr) 2fr;
+  gap: 16px;
+  font-size: 18px;
+}
+
+.blind-review-panel dt {
+  font-weight: 700;
+}
+
+.blind-review-panel dd {
+  margin: 0;
+}
+
+.blind-review-panel ul {
+  padding-left: 24px;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.blind-continue {
+  margin-top: 64px;
+}
+
+@media (max-width: 700px) {
+  .blind-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .blind-review-panel dl {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .blind-continue {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* Blind Mode — Card Selection */
+
+.blind-card-instructions {
+  max-width: 720px;
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+.blind-card-list {
+  max-width: 760px;
+  margin-bottom: 40px;
+}
+
+.blind-card-list h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.blind-card-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.blind-card-option {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 24px;
+  border: 2px solid #052985;
+  border-radius: 12px;
+  background: #f0f5ff;
+  color: #03050a;
+  font-family: inherit;
+  font-size: 22px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.blind-card-option:hover {
+  background: #dfeaff;
+}
+
+.blind-card-option:focus-visible {
+  outline: 5px solid #ffc208;
+  outline-offset: 4px;
+}
+
+.blind-card-valid {
+  margin-left: auto;
+  color: #052985;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.blind-confirm-question {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Blind Mode — Confirmation and Result */
+
+.blind-confirm-panel,
+.blind-result-panel {
+  max-width: 760px;
+  padding: 32px;
+  margin-bottom: 32px;
+  background: #f0f5ff;
+  border: 2px solid #052985;
+  border-radius: 12px;
+}
+
+.blind-confirm-question {
+  font-size: 28px;
+  margin: 0 0 24px;
+  line-height: 1.4;
+}
+
+.blind-valid-play {
+  font-size: 20px;
+  font-weight: 700;
+  color: #052985;
+}
+
+.blind-result-panel h2 {
+  font-size: 28px;
+  margin: 0 0 16px;
+}
+
+.blind-result-panel p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.blind-result-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 32px;
+  font-size: 18px;
+}
+
+.blind-result-details dt {
+  font-weight: 700;
+}
+
+.blind-result-details dd {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .blind-confirm-panel,
+  .blind-result-panel {
+    padding: 24px;
+  }
+
+  .blind-result-details {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
